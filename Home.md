@@ -4,6 +4,10 @@
 ## 1.1 Question and Answer
 <p align=center>Table 1: Question and Answer</p>
 
+|**Sl.No**|**Questions**        |**Answer**                 |**Objective / Function / Constraint**|
+|---|----------------|------------------|------------------|
+
+
 
 ## 1.2 Basic Survey & Requirements
 <p align=center>Table 2: Observation from literature survey</p>
@@ -19,14 +23,14 @@ _**Step 1:**_ Prepare a list of design objectives
 _**Step 1:**_ Prepare a list of design constraints
 <p align=center>Table 4: Identified Constraints</p>
 
-
 |_**Problem Definition Version 1.2 :**_|
 |-----------|
 
+## 1.5 Establish Functions 
+_**Step 1:**_ Prepare a list of design functions 
+<p align=center>Table 5: Identified Functions</p>
 
 |_**Problem Definition Version 1.3 :**_|
 |-----------|
-
-
 
 
