@@ -4,12 +4,13 @@
 ## 1.1 Question and Answer
 <p align=center>Table 1: Question and Answer</p>
 
-|**Sl.No**|**Questions**        |**Answer**                 |**Objective / Function / Constraint**|
+|**Sl.No**|**Questions**|**Answer**|**Objective / Function / Constraint**|
 |---|----------------|------------------|------------------|
+|01.|Should the machine be automatic, semiautomatic or manual?|Semiautomatic|Objective|
+|02.|Machine should be fixed or portable?|Fixed but able to port from one place to another|
 
 
-
-## 1.2 Basic Survey & Requirements
+# 1.2 Basic Survey & Requirements
 <p align=center>Table 2: Observation from literature survey</p>
 
 ## 1.3 Identifying Client's Objectives 
