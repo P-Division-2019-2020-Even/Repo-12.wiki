@@ -47,6 +47,6 @@ _**Step 1:**_ Prepare a list of design functions
 
 |<p align=left>_**Problem Definition Version 1.3**_</p>|
 |-----------|
-|Design a Semi-automatic Single-player gaming machine.The machine should be easily portable and user-friendly.The machine should  not exceed the dimensionally by 2 * 1 * 2 feet & cost of making should not exceed ₹4000.It should give a minimum 3 hours of playtime along with graphics and background music. And the difficulty level must increase as the score increases.It should display the highscore.|
+|Design a Semi-automatic Single-player gaming machine.The machine should be easily portable and user-friendly.The machine should  not exceed the dimensions of 2 * 1 * 2 feet & the budget should not exceed ₹4000.It should give a minimum 3 hours of playtime along with graphics and background music. And the difficulty level must increase as the score increases.It should display the highscore.|
 
 
