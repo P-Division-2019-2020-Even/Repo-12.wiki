@@ -28,7 +28,7 @@ _**Step 1:**_ Prepare a list of design objectives
 <p align=center>Table 3: Objectives identified</p>
 
 |SI.No|Objective|
-
+|---|--------|
 
 |_**Problem Definition Version 1.1 :**_|
 |-----------|
