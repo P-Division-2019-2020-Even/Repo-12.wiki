@@ -24,6 +24,7 @@
 |01|
 
 ## 1.3 Identifying Client's Objectives 
+|01|
 _**Step 1:**_ Prepare a list of design objectives 
 <p align=center>Table 3: Objectives identified</p>
 
