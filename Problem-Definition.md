@@ -37,7 +37,7 @@ _**Step 1:**_ Prepare a list of design objectives
 _**Step 1:**_ Prepare a list of design constraints
 <p align=center>Table 4: Identified Constraints</p>
 
-|SI.No|Objective|
+|SI.No|Constraints|
 |---|--------|
 |01|The maximum weight of Machine must be 5 kg|
 |02|Macine must not dimensionally exceed 2*1*1 ft|
