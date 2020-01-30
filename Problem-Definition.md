@@ -1,4 +1,3 @@
-# 1. Problem Definition
 **Need Statement:** A new shopping mall which has opened in Hubballi is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example,she is not very keen on that game machine.
 
 ## 1.1 Question and Answer
@@ -16,7 +15,7 @@
 |08.|Should the machine be user friendly?| Yes |Objective|
 |09.|What are the Other functions expected in the Gaming Machine?|a)Background Music<br/> b)Graphics<br/> c)Display Highscore|Function|
 
-# 1.2 Basic Survey & Requirements
+## 1.2 Basic Survey & Requirements
 <p align=center>Table 2: Observation from literature survey</p>
 
 |Sl.No|Observation from Surveys|Requirements|
