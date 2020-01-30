@@ -37,6 +37,15 @@ _**Step 1:**_ Prepare a list of design objectives
 _**Step 1:**_ Prepare a list of design constraints
 <p align=center>Table 4: Identified Constraints</p>
 
+|SI.No|Objective|
+|---|--------|
+|01|The maximum weight of Machine must be 5 kg|
+|02|Macine must not dimensionally exceed 2*1*1 ft|
+|03|The maximum cost under which machine is made is ₹ 4000|
+|04|The minimum Playback time that gaming machine must offer is 3 Hours|
+
+
+
 |_**Problem Definition Version 1.2 :**_|
 |-----------|
 
