@@ -62,12 +62,11 @@ _**Step 1:**_ Prepare a list of design functions
 |-----|----------|
 |01|Background Music|
 |02|Increase difficulty with time|
-|03||
-|04||
-|05||
+|03|Able to display High Score|
+|04|Graphics and Lights|
 
 |<p align=left>_**Problem Definition Version 1.3**_</p>|
 |-----------|
-|Design a Semi-automatic Single-player gaming machine.The machine should be easily portable and user-friendly.The machine should  not exceed the dimensions of 2 * 1 * 2 feet & the budget should not exceed ₹4000.It should give a minimum 3 hours of playtime along with graphics and background music. And the difficulty level must increase as the score increases.It should display the highscore.|
+|Design a Semi-Automatic Gaming Machine that is User-friendly, which is portable but must be able get fixed. The weight of the Machine should not exceed 5 kg. The manufacturing Cost should not exceed ₹ 4000.  The Gaming Machine and able to play continuously without providing any Electric Shock during the Play-hours, where the minimum Playback time that gaming machine must offer is 3 Hours. The Machine must facilitate Background Music, Graphics and Lights for entertainment. The machine must have ability to Increase the Difficulty with time |
 
 
