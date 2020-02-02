@@ -60,8 +60,11 @@ _**Step 1:**_ Prepare a list of design functions
 
 |Sl.No|Functions|
 |-----|----------|
-
-
+|01|Background Music|
+|02|Increase difficulty with time|
+|03||
+|04||
+|05||
 
 |<p align=left>_**Problem Definition Version 1.3**_</p>|
 |-----------|
