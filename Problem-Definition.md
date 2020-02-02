@@ -31,9 +31,13 @@ _**Step 1:**_ Prepare a list of design objectives
 |SI.No|Objective|
 |---|--------|
 |01|Machine should be user friendly|
+|02|Machine should be Semi-Automatic.|
+|03|Machine should be portable.| 
+|04| Machine should not provide any Electric Shock during the Play-hours.|
 
-|_**Problem Definition Version 1.1 :**_|
+|<p align=left>_**Problem Definition Version 1.1**_</p>|
 |-----------|
+|Design a Semi-Automatic Gaming Machine that is User-friendly, which is portable and able to play continuously without providing any Electric Shock during the Play-hours.|
 
 ## 1.4 Identify constraints 
 _**Step 1:**_ Prepare a list of design constraints
@@ -42,7 +46,7 @@ _**Step 1:**_ Prepare a list of design constraints
 |SI.No|Constraints|
 |---|--------|
 |01|The maximum weight of Machine must be 5 kg|
-|02|Macine must not dimensionally exceed 2*1*1 ft|
+|02|Macine must not dimensionally exceed 1 * 2 * 2 ft|
 |03|The maximum cost under which machine is made is ₹ 4000|
 |04|The minimum Playback time that gaming machine must offer is 3 Hours|
 
