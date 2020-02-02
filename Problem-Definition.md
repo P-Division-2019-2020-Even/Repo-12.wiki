@@ -46,14 +46,13 @@ _**Step 1:**_ Prepare a list of design constraints
 |SI.No|Constraints|
 |---|--------|
 |01|The maximum weight of Machine must be 5 kg|
-|02|Macine must not dimensionally exceed 1 * 2 * 2 ft|
+|02|Machine must not dimensionally exceed 1 * 2 * 2 ft|
 |03|The maximum cost under which machine is made is ₹ 4000|
 |04|The minimum Playback time that gaming machine must offer is 3 Hours|
 
-
-
-|_**Problem Definition Version 1.2 :**_|
+|<p align=left>_**Problem Definition Version 1.2**_</p>|
 |-----------|
+|Design a Semi-Automatic Gaming Machine that is User-friendly, which is portable but must be able get fixed. The weight of the Machine should not exceed 5 kg. The manufacturing Cost should not exceed ₹ 4000.  The Gaming Machine and able to play continuously without providing any Electric Shock during the Play-hours, where the minimum Playback time that gaming machine must offer is 3 Hours|
 
 ## 1.5 Establish Functions 
 _**Step 1:**_ Prepare a list of design functions 
