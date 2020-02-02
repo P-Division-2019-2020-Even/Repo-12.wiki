@@ -28,7 +28,7 @@
 _**Step 1:**_ Prepare a list of design objectives 
 <p align=center>Table 3: Objectives identified</p>
 
-|SI.No|Objective|
+|Sl.No|Objective|
 |---|--------|
 |01|Machine should be user friendly|
 |02|Machine should be Semi-Automatic.|
@@ -43,7 +43,7 @@ _**Step 1:**_ Prepare a list of design objectives
 _**Step 1:**_ Prepare a list of design constraints
 <p align=center>Table 4: Identified Constraints</p>
 
-|SI.No|Constraints|
+|Sl.No|Constraints|
 |---|--------|
 |01|The maximum weight of Machine must be 5 kg|
 |02|Machine must not dimensionally exceed 1 * 2 * 2 ft|
@@ -57,6 +57,11 @@ _**Step 1:**_ Prepare a list of design constraints
 ## 1.5 Establish Functions 
 _**Step 1:**_ Prepare a list of design functions 
 <p align=center>Table 5: Identified Functions</p>
+
+|Sl.No|Functions|
+|-----|----------|
+
+
 
 |<p align=left>_**Problem Definition Version 1.3**_</p>|
 |-----------|
