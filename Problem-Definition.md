@@ -20,7 +20,9 @@
 
 |Sl.No|Observation from Surveys|Requirements|
 |---|----------------|------------------|
-|01|
+|01|Weight of Machine|It should be portable but fixed|
+|02|Playtime|It must be continuously able to play for 3 hours|
+|03|Cost| Cost should not exceed|₹ 4000|
 
 ## 1.3 Identifying Client's Objectives
 _**Step 1:**_ Prepare a list of design objectives 
