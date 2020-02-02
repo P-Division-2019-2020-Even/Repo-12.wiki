@@ -67,6 +67,4 @@ _**Step 1:**_ Prepare a list of design functions
 
 |<p align=left>_**Problem Definition Version 1.3**_</p>|
 |-----------|
-|Design a Semi-Automatic Gaming Machine that is User-friendly, which is portable but must be able get fixed. The weight of the Machine should not exceed 5 kg. The manufacturing Cost should not exceed ₹ 4000.  The Gaming Machine and able to play continuously without providing any Electric Shock during the Play-hours, where the minimum Playback time that gaming machine must offer is 3 Hours. The Machine must facilitate Background Music, Graphics and Lights for entertainment. The machine must have ability to Increase the Difficulty with time |
-
-
+|Design a Semi-Automatic Gaming Machine that is User-friendly, which is portable but must be able get fixed. The weight of the Machine should not exceed 5 kg. The manufacturing Cost should not exceed ₹ 4000.  The Gaming Machine and able to play continuously without providing any Electric Shock during the Play-hours, where the minimum Playback time that gaming machine must offer is 3 Hours. The Machine must facilitate Background Music, Graphics and Lights for entertainment. The machine must have ability to Increase the Difficulty with time and able to display High Score at the end of the Game|
