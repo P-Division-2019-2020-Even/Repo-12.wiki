@@ -14,6 +14,15 @@ Of all the games out there, the most entertaining are arcades games. So, we thou
 
 Click [here](https://create.arduino.cc/projecthub/theSTEMpedia/smart-basketball-arcade-game-with-score-counting-hoops-2abf5b) for Complete Description of the project.
 
+# List of some Basic Components Required
+|Sl.NO|Components|Mechanism|Online Price(in Rs.)|Link for more information|
+|-----|----------|----------|-------------------|--------------------------|
+|01.||          |          |          |           |
+|02.|   |          |          |          |           |
+|03.|   |          |          |          |           |
+
+
+
 # Brief Description of each Component
 * ## Stepper motor
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
