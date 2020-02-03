@@ -2,6 +2,8 @@
 Today Gaming has turned from a source of entertainment to a million-dollar industry. With the Introduction to the Android in the Smartphones gaming has become the part of the life that seems to fit in a pocket. Gaming Machines were highly popular in the 20th Century. The Gaming Machines were popularized because of the Gambling Machine which were Coin Operated. The evolution of video games in the end of the 20th Century and the Play Stations in the beginning of the 21st Century captured the market of the traditional Gaming Machines. Now we have Gaming Machines that have ability to function on 3d Graphics.
 
 # Pertinent information
+![HISTORY](https://techcrunch.com/wp-content/uploads/2015/10/vidya.jpg?w=1390&crop=1)
+
 Gaming Machine are the rich source of entertainment they can be categorized into various classes like:
 
 # Some Similar Gaming Machines
