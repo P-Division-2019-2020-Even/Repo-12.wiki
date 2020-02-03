@@ -17,9 +17,14 @@ Click [here](https://create.arduino.cc/projecthub/theSTEMpedia/smart-basketball-
 # List of some Basic Components Required
 |Sl.NO|Components|Mechanism|Online Price(in Rs.)|Link for more information|
 |-----|----------|----------|-------------------|--------------------------|
-|01.||          |          |          |           |
-|02.|   |          |          |          |           |
+|01.|Arduino Mega 2560 |          |          |          |           |
+|02.|Breadboard|          |          |          |           |
+|03.|USB Cable|          |          |          |           |
+|02.||          |          |          |           |
 |03.|   |          |          |          |           |
+|04.||          |          |          |           |
+|05.|   |          |          |          |           |
+|06.|   |          |          |          |           |
 
 
 
