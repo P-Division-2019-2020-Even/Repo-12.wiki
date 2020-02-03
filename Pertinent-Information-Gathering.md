@@ -15,19 +15,26 @@ Click [here](https://create.arduino.cc/projecthub/theSTEMpedia/smart-basketball-
 # Brief Description of each Component
 * ## Stepper motor
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+![STEPPER MOTOR](https://cdn-reichelt.de/bilder/web/artikel_ws/A300/ACT_17HS4417.jpg)
 
 * ## Breadboard
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also popular with students and in technological education. Older breadboard types did not have this property.
+![BREADBOARD](https://www.roboelements.com/wp-content/uploads/2017/08/830-Point-Breadboard-for-solderless-prototyping-1.jpg)
 
 * ## Adruino MEGA 2560
 The Arduino Mega 2560 is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.
 
+![ARDUINO_MEGA](https://static.generation-robots.com/6570-large_default/arduino-mega-2560-rev-3-board.jpg)
+
 * ## USB cable
 USB (abbreviation of Universal Serial Bus) is an industry standard that establishes specifications for cables, connectors and protocols for connection, communication and power supply between personal computers and their peripheral devices.
+
+![USB cable](https://cdn11.bigcommerce.com/s-yo2n39m6g3/images/stencil/608x608/products/1333/2330/Capture_eee__26137.1551348820.PNG?c=2)
 
 * ## MATLAB
 MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment and proprietary programming language developed by MathWorks. MATLAB allows matrix manipulations, plotting of functions and data, implementation of algorithms, creation of user interfaces, and interfacing with programs written in other languages, including C, C++, C#, Java, Fortran and Python
 
+![MATLAB_LOGO](https://img.stackshare.io/service/1214/h5g3etjnacmazg8oq17z.jpeg)
 
 
 
