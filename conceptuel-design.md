@@ -1,10 +1,10 @@
 # **2. Conceptual Design and Product Architecture**
 ## 2.1 Establishing Functions
 **Sl.No**|**Functions**
-
-**1**|
-**2**|
-**3**|
+--------|----------
+**1**|Moving Platform
+**2**|Dino Jump
+**3**|Obstacles 
 **4**|
 **5**|
 **6**|
