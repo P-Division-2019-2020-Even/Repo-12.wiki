@@ -4,3 +4,6 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |-----|----|-----|-----|-----|-----|
 |01|Aurdino mega2560+USB cable|_|_|01|_|
 |02|Breadboard|_|_|01|_|
+|03|LCD display|LCD|16×2lines|1|_|
+|04|DC motar|_||2|_|
+|05|Servo motar|||3|_|
