@@ -13,3 +13,9 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |09|Adapter|_|5V and 12V|1/1|_|
 |10|Resistor|_|10K ohm|3|_|
 |11|motor clamps|mental sheet||4||
+|12|2 channel really module|_|5V DC|1|_|
+|13|Diodes|_|IN 4007|1|_|
+|14|LED lights|_|multiple colors|12|_|
+|15|speaker module|_||2|_|
+|16|Buttons|_|3 botton board|1|_|
+|17|single standard wire|_|yellow, green,red colour|1m|_|
