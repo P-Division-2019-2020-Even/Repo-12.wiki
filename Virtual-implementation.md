@@ -3,7 +3,7 @@
 SI.No|Part name|Material which part is made up of|Specification of material|Quantity|Fabrication proses needed|
 |-----|----|-----|-----|-----|-----|
 |01|Micro controller|_|Aurdino mega 2560_|01|_|
-|02|Seneors|_|||_|
+|02|sensors|_|||_|
 |03|LCD display|LCD|16×2lines|1|_|
 |04|DC motar|_|Veriablespeed|2|_|
 |05|Servo motar|||3|_|
