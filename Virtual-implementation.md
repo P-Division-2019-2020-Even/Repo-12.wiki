@@ -2,7 +2,7 @@
 
 SI.No|Part name|Material which part is made up of|Specification of material|Quantity|Fabrication proses needed|
 |-----|----|-----|-----|-----|-----|
-|01|Aurdino mega2560+USB cable|_|_|01|_|
+|01|Micro controller|_|Aurdino mega 2560_|01|_|
 |02|Breadboard|_|_|01|_|
 |03|LCD display|LCD|16×2lines|1|_|
 |04|DC motar|_|Veriablespeed|2|_|
