@@ -7,3 +7,5 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |03|LCD display|LCD|16×2lines|1|_|
 |04|DC motar|_||2|_|
 |05|Servo motar|||3|_|
+|06|Dinosaur|Acrylic sheet|9×5cm|1|lessor cutting|
+|07|conver belt||1||
