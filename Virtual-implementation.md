@@ -6,6 +6,7 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |02|Breadboard|_|_|01|_|
 |03|LCD display|LCD|16×2lines|1|_|
 |04|DC motar|_|Veriablespeed|2|_|
+
 |05|Servo motar|||3|_|
 |06|Dinosaur|Acrylic sheet|9×5cm|1|lessor cutting|
 |07|conver belt||1||
@@ -19,3 +20,6 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |15|speaker module|_||2|_|
 |16|Buttons|_|3 botton board|1|_|
 |17|single standard wire|_|yellow, green,red colour|1m|_|
+|18|Nuts and bolts|metal|6mm|10||
+|19|Aluminum rod|aluminum|5mm×30cm|1|cutting and shaffering|
+
