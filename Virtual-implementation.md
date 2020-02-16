@@ -8,7 +8,7 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |04|DC motar|_|Veriablespeed|2|_|
 |05|Servo motar|||3|_|
 |06|Dinosaur|Acrylic sheet|9×5cm|1|lessor cutting|
-|07|conver belt||1||
+|07|conver belt|Rubber||1|sticking|
 |08|Limite switch|-|2|_|_|
 |09|Adapter|_|5V and 12V|1/1|_|
 |10|Resistor|_|10K ohm|3|_|
