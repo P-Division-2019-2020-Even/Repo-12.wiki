@@ -3,7 +3,7 @@
 SI.No|Part name|Material which part is made up of|Specification of material|Quantity|Fabrication proses needed|
 |-----|----|-----|-----|-----|-----|
 |01|Micro controller|_|Aurdino mega 2560_|01|_|
-|02|Breadboard|_|_|01|_|
+|02|Seneors|_|||_|
 |03|LCD display|LCD|16×2lines|1|_|
 |04|DC motar|_|Veriablespeed|2|_|
 |05|Servo motar|||3|_|
@@ -22,4 +22,4 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |18|Nuts and bolts|metal|6mm|10||
 |19|Aluminum rod|aluminum|5mm×30cm|1|cutting and shaffering|
 |20|Hook|metal|small|2|_|
-|21|
+|21|Breadboard|_|_|01|_|
