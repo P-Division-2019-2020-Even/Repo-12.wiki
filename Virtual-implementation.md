@@ -21,4 +21,5 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |17|single standard wire|_|yellow, green,red colour|1m|_|
 |18|Nuts and bolts|metal|6mm|10||
 |19|Aluminum rod|aluminum|5mm×30cm|1|cutting and shaffering|
-
+|20|Hook|metal|small|2|_|
+|21|
