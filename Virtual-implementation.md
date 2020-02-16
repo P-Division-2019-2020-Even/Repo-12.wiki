@@ -9,3 +9,7 @@ SI.No|Part name|Material which part is made up of|Specification of material|Quan
 |05|Servo motar|||3|_|
 |06|Dinosaur|Acrylic sheet|9×5cm|1|lessor cutting|
 |07|conver belt||1||
+|08|Limite switch|-|2|_|_|
+|09|Adapter|_|5V and 12V|1/1|_|
+|10|Resistor|_|10K ohm|3|_|
+|11|motor clamps|mental sheet||4||
