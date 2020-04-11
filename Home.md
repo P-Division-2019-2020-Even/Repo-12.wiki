@@ -10,6 +10,9 @@
 
 ### **Category:** GAMING MACHINE
 
+**TEAM: 12**
+<p align="center"> <b><h1>GOOGLE T-REX MECHANICAL VERSION</h1></b> </p>
+
 ![Dino_gif](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Dino_non-birthday_version.gif)
 
 <p align="center">
