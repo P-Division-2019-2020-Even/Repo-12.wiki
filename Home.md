@@ -25,4 +25,4 @@
   <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Dino_non-birthday_version.gif">
 </p>
 
-![FULLMODEL](https://github.com/P-Division-2019-2020-Even/Repo-12/blob/master/FULL3DMODEL.JPG)
+![FULLMODEL](https://github.com/P-Division-2019-2020-Even/Repo-12/blob/master/3DMODELENTIRESYSTEMFULL.jpg)
