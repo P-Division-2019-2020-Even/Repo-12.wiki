@@ -13,6 +13,8 @@
 **TEAM: 12**
 <p align="center"> <b>GOOGLE T-REX MECHANICAL VERSION</b></p>
 
+
+
 ![Dino_gif](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Dino_non-birthday_version.gif)
 
 <p align="center">
@@ -22,3 +24,5 @@
 <p align="right">
   <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Dino_non-birthday_version.gif">
 </p>
+
+![FULLMODEL](https://github.com/P-Division-2019-2020-Even/Repo-12/blob/master/FULL3DMODEL.JPG)
